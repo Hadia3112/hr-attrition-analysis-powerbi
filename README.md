@@ -36,7 +36,7 @@ This dashboard transforms raw HR data into clear, actionable insights through 3 
 ![Executive Summary](Executive%20Summary.PNG)
 
 ### 2️⃣ Tenure & Personal Factors
-![Tenure and Personal Factors](Tensure%20%26%20Personal%20Factors.PNG)
+![Tenure and Personal Factors](Tenure%20%26%20Personal%20Factors.PNG)
 
 ### 3️⃣ Demographics & Work Factors
 ![Demographics and Work Factors](Demographics%20and%20Work%20Factors.PNG)
@@ -61,24 +61,4 @@ This dashboard transforms raw HR data into clear, actionable insights through 3 
 1. Review compensation structure for entry-level and low-income roles
 2. Strengthen onboarding and 90-day check-ins for new hires
 3. Revisit overtime policies and workload distribution
-4. Investigate Sales department-specific retention strategies (exit interviews, support programs)
-
-## Files in This Repository
-
-* `Executive Summary.PNG`, `Tensure & Personal Factors.PNG`, `Demographics and Work Factors.PNG` — Dashboard preview images
-* `README.md` — Project documentation
-
-## Connect
-Built by Hadia Ahad | Data Analyst
-* LinkedIn: [linkedin.com/in/hadi12]
-* GitHub: [github.com/Hadia3112](https://github.com/Hadia3112)
-
-⭐ If you found this project useful, feel free to star this repository!
-
-
-## How It Was Built
-
-- Cleaned data using Power Query (removed constant columns, handled data types)
-- Created DAX measures (Attrition Rate, Total Employees)
-- Built conditional/calculated columns to group continuous data (Income, Age, Tenure)
-- Designed a 3-page dashboard: Executive Summary, and detailed factor breakdowns
+4. Investigate Sales department-specific retention strategies (exit
